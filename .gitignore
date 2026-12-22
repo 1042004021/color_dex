@@ -1,0 +1,7 @@
+# build outputs and local files
+**/build/
+**/gen/
+**/debug.keystore
+*.apk.idsig
+*.log
+tmpclasses/
